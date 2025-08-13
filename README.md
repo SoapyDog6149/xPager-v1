@@ -9,7 +9,12 @@
 
 This is the code for 𝕏Pager, a simple pager system communicating through ECAPS - Electronic Communication Advanced Protocol System.
 
-## ON FIRST USE/Connect to 192.168.4.1:
+## Installation
+Firstly, the CYD requires an install of LVGL + Micropython, you can follow the Github [here]([url](https://github.com/de-dh/ESP32-Cheap-Yellow-Display-Micropython-LVGL?tab=readme-ov-file)) to install LVGL + Micropython onto your device.
+
+After verifying a nominal installation of LVGL + Micropython, delete the all current files in its drive except the display_driver.py, then upload the files in the folder "xPager" to your CYD device via an applicable IDE such as Thonny to its drive. Delete the given display_driver.py in the xPager and use the one which you have configured.
+
+### ON FIRST USE/Connect to 192.168.4.1:
 You will be prompted to connect to Access Point 192.168.4.1 on boot screen if the device does not find or recognise any known networks.
 - 1.) Go to any smart device i.e. Phone and connect to the WiFi ssid "XPager" with the password "xpager1234"
 - 2.) Go to your favourite browser and enter 192.168.4.1 into the search bar. It may take a while to load.
@@ -19,11 +24,11 @@ You will be prompted to connect to Access Point 192.168.4.1 on boot screen if th
 
 If you desire to skip the wifi connection, simply press "SKIP WIFI" during the boot phase. You can always reconnect by restarting the device in Settings.
 
-## Sending Messages
+### Sending Messages
 To send messages, simply go to the "MESSAGES" tab, and press the button "Send Message". Input your message and press send.
 
-## Changing Frequency
+### Changing Frequency
 To change frequency, go to "SETTINGS" tab and use the arrows to manipulate the current frequency. After doing so, 𝕏Pager requires a restart for frequency changes to take effect.
 
-## Changing Timezones
+### Changing Timezones
 To change the UTC timezone, go to "SETTINGS" and scroll to the bottom, where you will see a UTC selector. Change it to the desired UTC timezone and a restart is not required.
