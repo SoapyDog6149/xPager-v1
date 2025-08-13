@@ -7,7 +7,7 @@
 
 ## Introduction
 
-This is the code for 𝕏Pager, a simple pager system communicating through ECAPS.
+This is the code for 𝕏Pager, a simple pager system communicating through ECAPS - Electronic Communication Advanced Protocol System.
 
 ## ON FIRST USE/Connect to 192.168.4.1:
 You will be prompted to connect to Access Point 192.168.4.1 on boot screen if the device does not find or recognise any known networks.
@@ -17,4 +17,13 @@ You will be prompted to connect to Access Point 192.168.4.1 on boot screen if th
 - 4.) Wait for it to connect
 - 5.) Congrats! You have connected 𝕏Pager to the internet!
 
+If you desire to skip the wifi connection, simply press "SKIP WIFI" during the boot phase. You can always reconnect by restarting the device in Settings.
 
+## Sending Messages
+To send messages, simply go to the "MESSAGES" tab, and press the button "Send Message". Input your message and press send.
+
+## Changing Frequency
+To change frequency, go to "SETTINGS" tab and use the arrows to manipulate the current frequency. After doing so, 𝕏Pager requires a restart for frequency changes to take effect.
+
+## Changing Timezones
+To change the UTC timezone, go to "SETTINGS" and scroll to the bottom, where you will see a UTC selector. Change it to the desired UTC timezone and a restart is not required.
