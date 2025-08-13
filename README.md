@@ -10,9 +10,11 @@
 This is the code for 𝕏Pager, a simple pager system communicating through ECAPS - Electronic Communication Advanced Protocol System.
 
 ## Installation
-Firstly, the CYD requires an install of LVGL + Micropython, you can follow the Github [here]([url](https://github.com/de-dh/ESP32-Cheap-Yellow-Display-Micropython-LVGL?tab=readme-ov-file)) to install LVGL + Micropython onto your device.
+Firstly, the CYD requires an install of LVGL + Micropython, you can follow the github link below to install LVGL + Micropython onto your device.
 
 After verifying a nominal installation of LVGL + Micropython, delete the all current files in its drive except the display_driver.py, then upload the files in the folder "xPager" to your CYD device via an applicable IDE such as Thonny to its drive. Delete the given display_driver.py in the xPager and use the one which you have configured.
+
+LVGL install - https://github.com/de-dh/ESP32-Cheap-Yellow-Display-Micropython-LVGL?tab=readme-ov-file 
 
 ### ON FIRST USE/Connect to 192.168.4.1:
 You will be prompted to connect to Access Point 192.168.4.1 on boot screen if the device does not find or recognise any known networks.
