@@ -95,7 +95,7 @@ def run():  #main func.
     # version text below logo
     versiontext = lv.label(main_screen)
     versiontext.set_recolor(True)
-    versiontext.set_text(f"#eeebf4 VERSION 1.0.0 #")
+    versiontext.set_text(f"#eeebf4 VERSION 1.0.1 #")
     versiontext.align(lv.ALIGN.CENTER, 0, 15)
 
     # x text iteself
@@ -1016,4 +1016,5 @@ def run():  #main func.
             time.sleep_ms(10)
         except MemoryError:
             machine.reset()
+
 
