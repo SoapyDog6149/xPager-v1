@@ -9,6 +9,8 @@
 
 This is the code for 𝕏Pager, a simple pager system communicating through ECAPS - Electronic Communication Advanced Protocol System.
 
+A rugged case designed for the Pager is available in the folder "Rugged Case"
+
 ## Installation
 Firstly, the CYD requires an install of LVGL + Micropython, you can follow the github link below to install LVGL + Micropython onto your device.
 
