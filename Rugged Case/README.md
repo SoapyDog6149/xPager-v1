@@ -14,3 +14,5 @@ Parts List:
 - 1x 4 Pin 1.25mm JST GPIO cable
 
 The above .3mf file contains the PLA parts for Bambu Studio for a multicolor print
+
+*The case may not be 100% waterproof and I am not liable to any damage to property caused!
