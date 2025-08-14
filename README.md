@@ -11,6 +11,10 @@ This is the code for 𝕏Pager, a simple pager system communicating through ECAP
 
 A rugged case designed for the Pager is available in the folder "Rugged Case"
 
+It can read messages in Latin characters and also decrypt morse code.
+
+It can write messages however in Latin characters only.
+
 ## Installation
 Firstly, the CYD requires an install of LVGL + Micropython, you can follow the github link below to install LVGL + Micropython onto your device.
 
