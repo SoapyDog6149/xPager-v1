@@ -10,6 +10,42 @@ import gc
 import ussl
 import ntptime
 
+# Dictionary representing the morse code chart
+MORSE_CODE_DICT = { 'A':'.-', 'B':'-...',
+                    'C':'-.-.', 'D':'-..', 'E':'.',
+                    'F':'..-.', 'G':'--.', 'H':'....',
+                    'I':'..', 'J':'.---', 'K':'-.-',
+                    'L':'.-..', 'M':'--', 'N':'-.',
+                    'O':'---', 'P':'.--.', 'Q':'--.-',
+                    'R':'.-.', 'S':'...', 'T':'-',
+                    'U':'..-', 'V':'...-', 'W':'.--',
+                    'X':'-..-', 'Y':'-.--', 'Z':'--..'
+                    }
+
+REVERSE_DICT = {v: k for k, v in MORSE_CODE_DICT.items()}
+
+# Function to decrypt the string
+def decrypt(message):
+    message += ' '
+
+    decipher = []
+    citext = ''
+    i = 0
+    for letter in message:
+        # checks for space
+        if (letter != ' '):
+            i = 0
+            citext += letter
+
+        else:
+            i += 1
+            if i == 2 :
+                decipher.append(' ')
+            else:
+                decipher.append(REVERSE_DICT.get(citext, ''))
+                citext = ''
+    return ''.join(decipher)
+    
 last_id = None
 latest_msgs = []
 
@@ -234,8 +270,16 @@ def run():  #main func.
                     if obj.get("event") == "message": #IF event is a message
                         text = obj.get("message") or "" #get item from dict
                         if text: #append to the list
-                            temp_msgs.append(text)
-                            last_id_new = obj.get("id", last_id_new) 
+                            try: #morse decode
+                                text_split = text.split(": ", 1)
+                                text_d = decrypt(text_split[1])
+                                if text_d.strip():
+                                    temp_msgs.append(text_split[0] + ": " + text_d)
+                                else:
+                                    temp_msgs.append(text)
+                            except Exception: #elif fail
+                                temp_msgs.append(text)
+                            last_id_new = obj.get("id", last_id_new)            
                 except:
                     pass
             s.close() #close connection
@@ -252,7 +296,7 @@ def run():  #main func.
         except Exception:
             ntfy_connected = False
             gc.collect()
-            return False 
+            return False
 
     if wifi_connected:
         fetch_messages()
@@ -510,9 +554,6 @@ def run():  #main func.
         label_pool.append(lbl)
     gc.collect()
 
-    def cleanup_memory():
-        gc.collect()
-
     def update_wifi_symbols():
         color = 0xeeebf4 if ntfy_connected else 0xFF0000
         symbol_text = f"#{color:06x} {lv.SYMBOL.WIFI} #"
@@ -521,7 +562,7 @@ def run():  #main func.
 
     def refresh_ui(): #for refresh msg
         global content_height
-        cleanup_memory()
+        gc.collect()
 
         # hide all current labels
         for lbl in label_pool:
