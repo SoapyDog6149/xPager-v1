@@ -938,7 +938,7 @@ def run():  #main func.
                 return
             error_label.set_text("")
             message_count += 1
-            prefixed_msg = f"{username_prefix}{message_count:02d}: {msg}"
+            prefixed_msg = f"{username_prefix}{message_count}: {msg}"
             send_message(prefixed_msg)
             save_settings()
             ta.set_text("")
@@ -1016,5 +1016,3 @@ def run():  #main func.
             time.sleep_ms(10)
         except MemoryError:
             machine.reset()
-
-
