@@ -95,7 +95,7 @@ def run():  #main func.
     # version text below logo
     versiontext = lv.label(main_screen)
     versiontext.set_recolor(True)
-    versiontext.set_text(f"#eeebf4 VERSION 1.0.1 #")
+    versiontext.set_text(f"#eeebf4 VERSION 1.0.2 #")
     versiontext.align(lv.ALIGN.CENTER, 0, 15)
 
     # x text iteself
@@ -219,6 +219,8 @@ def run():  #main func.
 
     def save_settings():
         with open('settings.txt', 'w') as f:
+            if message_count >= 99:
+                message_count = 0
             ujson.dump({'message_count': message_count, 'frequency': current_frequency, 'utc_offset_hours': utc_offset_hours}, f)
         gc.collect()
     # load the settings
