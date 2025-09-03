@@ -218,9 +218,9 @@ def run():  #main func.
         time.sleep(1)
 
     def save_settings():
+        if message_count >= 99:
+          message_count = 0
         with open('settings.txt', 'w') as f:
-            if message_count >= 99:
-                message_count = 0
             ujson.dump({'message_count': message_count, 'frequency': current_frequency, 'utc_offset_hours': utc_offset_hours}, f)
         gc.collect()
     # load the settings
@@ -1018,3 +1018,4 @@ def run():  #main func.
             time.sleep_ms(10)
         except MemoryError:
             machine.reset()
+
