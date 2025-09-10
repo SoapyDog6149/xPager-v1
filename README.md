@@ -41,3 +41,11 @@ To change frequency, go to "SETTINGS" tab and use the arrows to manipulate the c
 
 ### Changing Timezones
 To change the UTC timezone, go to "SETTINGS" and scroll to the bottom, where you will see a UTC selector. Change it to the desired UTC timezone and a restart is not required.
+
+
+# Planned Features (In Future)
+- Switch to Lilygo T-HMI for more PSRAM and RAM.
+- ESPNOW LoRa Capability mode switching with extendable antenna
+- LoRa and Internet Protocol (ECAPS) mode switching
+- Low definition GPS Map and Database in SD
+- Custom 18650 Charging PCB
