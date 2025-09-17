@@ -218,8 +218,6 @@ def run():  #main func.
         time.sleep(1)
 
     def save_settings():
-        if message_count >= 99:
-          message_count = 0
         with open('settings.txt', 'w') as f:
             ujson.dump({'message_count': message_count, 'frequency': current_frequency, 'utc_offset_hours': utc_offset_hours}, f)
         gc.collect()
@@ -942,6 +940,8 @@ def run():  #main func.
             message_count += 1
             prefixed_msg = f"{username_prefix}{message_count}: {msg}"
             send_message(prefixed_msg)
+            if message_count >= 99:
+                message_count = 0
             save_settings()
             ta.set_text("")
             poll_ntfy()  # Poll immediately after sending to fetch the new message
