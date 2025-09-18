@@ -47,7 +47,7 @@ To change the UTC timezone, go to "SETTINGS" and scroll to the bottom, where you
 - Switch to Lilygo T-HMI for more PSRAM and RAM.
 - GUI switchup: To [Garmin Aviation style UI](https://static.garmin.com/pumac/190-02955-01_a.pdf) (p158)
 - Frequency STBY modes like in Aviation 
-- ESPNOW LoRa Capability mode switching with extendable antenna
+- ESPNOW LoRa Capability mode switching with foldable LoRa antenna
 - LoRa and Internet Protocol (ECAPS) mode switching
 - Low definition GPS Map and Database in SD
 - Custom 18650 Charging PCB
