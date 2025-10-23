@@ -3,17 +3,17 @@
 
 
 
-# 𝕏Pager
+# 𝕏Pager Version 1
 
 ## Introduction
 
 This is the code for 𝕏Pager, a simple pager system communicating through ECAPS - Electronic Communication Advanced Protocol System.
 
-A rugged case designed for the Pager is available in the folder "Rugged Case"
-
 It can read messages in standard Latin characters and also decrypt morse code.
 
 It can write messages however in Latin characters only.
+
+xPager version 1 requires internet to message, although version 2 will incorporate LoRa capability
 
 ## Installation
 Firstly, the CYD requires an install of LVGL + Micropython, you can follow the github link below to install LVGL + Micropython onto your device.
@@ -41,13 +41,3 @@ To change frequency, go to "SETTINGS" tab and use the arrows to manipulate the c
 
 ### Changing Timezones
 To change the UTC timezone, go to "SETTINGS" and scroll to the bottom, where you will see a UTC selector. Change it to the desired UTC timezone and a restart is not required.
-
-
-# Planned Features (In Future)
-- Switch to Lilygo T-HMI for more PSRAM and RAM.
-- GUI switchup: To [Garmin Aviation style UI](https://static.garmin.com/pumac/190-02955-01_a.pdf) (p158)
-- Frequency STBY modes like in Aviation 
-- ESPNOW LoRa Capability mode switching with foldable LoRa antenna
-- LoRa and Internet Protocol (ECAPS) mode switching
-- Low definition GPS Map and Database in SD
-- Custom 18650 Charging PCB
