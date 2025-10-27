@@ -41,3 +41,9 @@ To change frequency, go to "SETTINGS" tab and use the arrows to manipulate the c
 
 ### Changing Timezones
 To change the UTC timezone, go to "SETTINGS" and scroll to the bottom, where you will see a UTC selector. Change it to the desired UTC timezone and a restart is not required.
+
+
+*This software is provided 'AS IS' and with no warranty. The author is not responsible for any damages, including direct, indirect, or consequential damages, that may arise from the use or inability to use this software*
+
+
+
