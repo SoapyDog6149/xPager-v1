@@ -8,11 +8,11 @@ Recomended Settings (PLA):
 - 0.12mm Layer Height
 
 Parts List:
-- 1x TP4056 BMS
+- 1x TP4056 BMS/CCCV
 - 1x DC to DC boost converter
 - 1x 21mm x 76mm x 19mm 18650 Battery Holder
 - 1x 4 Pin 1.25mm JST GPIO cable
 
-The above .3mf file contains the PLA parts for Bambu Studio for a multicolor print
+The above .3mf file contains the PLA parts for X1C Bambu Studio for a multicolor print
 
 *The case may not be 100% waterproof and I am not liable to any damage to property caused!
